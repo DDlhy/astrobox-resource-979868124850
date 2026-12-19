@@ -2,15 +2,15 @@
   "item": {
     "id": "979868124850",
     "restype": "watchface",
-    "name": "微文档",
-    "description": "一个可以在手环上办公做文档的软件，office365标准格式，拥有原版365大多数功能",
+    "name": "微演示",
+    "description": "一个可以在手环上办公做PPT的软件，office365标准格式，拥有原版365大多数功能",
     "preview": [
-      "media/ChatGPT 图像 2026年12月19日 20_01_48.png",
-      "media/ChatGPT 图像 2026年12月19日 20_01_56.png",
-      "media/ChatGPT 图像 2026年12月19日 20_02_05.png"
+      "media/下载 (3).webp",
+      "media/下载 (4).webp",
+      "media/下载.jpg"
     ],
-    "icon": "media/35150e27ed304d754075ae9be28f4b57.png",
-    "cover": "media/下载 (1).webp",
+    "icon": "media/9e68de1af0c9487a88db5a46f919f008.png",
+    "cover": "media/下载.webp",
     "author": [
       {
         "name": "lhy",
@@ -21,9 +21,9 @@
   "links": [],
   "downloads": {
     "xmb10p": {
-      "version": "2.6.2",
-      "file_name": "downloads/微文档-v2.6.2-10pro-3.101.043.bin",
-      "versionCode": 132610
+      "version": "0.6.2",
+      "file_name": "downloads/微演示-v0.6.2-10pro-3.101.043.bin",
+      "versionCode": 1538
     }
   },
   "ext": {
